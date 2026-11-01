@@ -6,17 +6,17 @@
     "target": "191.223.216.145",
     "method": "public-task-result"
   },
-  "observed_at": "2026-10-25T20:31:05.935Z",
-  "catalog_hash": "0514ee54f5d1acdacfbe8c3923767613b4ba315effd09d376b3fc7050d759fca",
-  "node_count": 171,
+  "observed_at": "2026-11-01T20:31:05.343Z",
+  "catalog_hash": "9a452ba1c2a161cb1c3104fbef4267d91c4eb761514e62b4bdfc1aea336a4f34",
+  "node_count": 170,
   "curated_count": 36,
   "region_counts": {
-    "north-america": 40,
+    "north-america": 39,
     "south-america": 8,
-    "europe": 49,
+    "europe": 48,
     "africa": 5,
     "middle-east": 16,
-    "asia": 49,
+    "asia": 50,
     "oceania": 2,
     "unknown": 2
   },
@@ -655,16 +655,6 @@
       "region": "europe"
     },
     {
-      "id": "EU_IT_110",
-      "ip": "92.42.100.5",
-      "location": "Italy, Milan",
-      "provider": "ZetNet",
-      "short_location": "IT Mil",
-      "short_provider": "ZetNet",
-      "country_code": "IT",
-      "region": "europe"
-    },
-    {
       "id": "EU_NL_150",
       "ip": "185.207.136.40",
       "location": "Netherlands, Eygelshoven",
@@ -981,6 +971,16 @@
       "provider": "Atharva",
       "short_location": "ID Jkt",
       "short_provider": "Athrva",
+      "country_code": "ID",
+      "region": "asia"
+    },
+    {
+      "id": "ID_310",
+      "ip": "178.83.180.15",
+      "location": "Indonesia, Bandung",
+      "provider": "Atlantic",
+      "short_location": "ID Bdo",
+      "short_provider": "Atlntc",
       "country_code": "ID",
       "region": "asia"
     },
@@ -1661,16 +1661,6 @@
       "provider": "Cubepath",
       "short_location": "US Hou",
       "short_provider": "Cubpth",
-      "country_code": "US",
-      "region": "north-america"
-    },
-    {
-      "id": "US_TX_5",
-      "ip": "104.4.224.169",
-      "location": "USA, TX, Fort Worth",
-      "provider": "AT&T",
-      "short_location": "US Dfw",
-      "short_provider": "AT&T",
       "country_code": "US",
       "region": "north-america"
     },
