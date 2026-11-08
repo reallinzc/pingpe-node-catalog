@@ -6,14 +6,14 @@
     "target": "191.223.216.145",
     "method": "public-task-result"
   },
-  "observed_at": "2026-11-01T20:31:05.343Z",
-  "catalog_hash": "9a452ba1c2a161cb1c3104fbef4267d91c4eb761514e62b4bdfc1aea336a4f34",
-  "node_count": 170,
+  "observed_at": "2026-11-08T20:30:51.252Z",
+  "catalog_hash": "1a0bf0b6156e9ab3abe24f720fbe29893975ef2b87336c1ab757d8a03f55518e",
+  "node_count": 172,
   "curated_count": 36,
   "region_counts": {
-    "north-america": 39,
+    "north-america": 40,
     "south-america": 8,
-    "europe": 48,
+    "europe": 49,
     "africa": 5,
     "middle-east": 16,
     "asia": 50,
@@ -246,7 +246,7 @@
     },
     {
       "id": "CA_BC_2",
-      "ip": "24.86.248.28",
+      "ip": "24.85.201.99",
       "location": "Canada, BC, Vancouver",
       "provider": "Shaw",
       "short_location": "CA Van",
@@ -652,6 +652,16 @@
       "short_location": "IE Dub",
       "short_provider": "ZetNet",
       "country_code": "IE",
+      "region": "europe"
+    },
+    {
+      "id": "EU_IT_110",
+      "ip": "92.42.100.5",
+      "location": "Italy, Milan",
+      "provider": "ZetNet",
+      "short_location": "IT Mil",
+      "short_provider": "ZetNet",
+      "country_code": "IT",
       "region": "europe"
     },
     {
@@ -1661,6 +1671,16 @@
       "provider": "Cubepath",
       "short_location": "US Hou",
       "short_provider": "Cubpth",
+      "country_code": "US",
+      "region": "north-america"
+    },
+    {
+      "id": "US_TX_5",
+      "ip": "107.197.149.227",
+      "location": "USA, TX, Fort Worth",
+      "provider": "AT&T",
+      "short_location": "US Dfw",
+      "short_provider": "AT&T",
       "country_code": "US",
       "region": "north-america"
     },
