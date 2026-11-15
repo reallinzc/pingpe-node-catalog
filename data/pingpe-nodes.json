@@ -6,19 +6,19 @@
     "target": "191.223.216.145",
     "method": "public-task-result"
   },
-  "observed_at": "2026-11-08T20:30:51.252Z",
-  "catalog_hash": "1a0bf0b6156e9ab3abe24f720fbe29893975ef2b87336c1ab757d8a03f55518e",
-  "node_count": 172,
+  "observed_at": "2026-11-15T20:30:42.322Z",
+  "catalog_hash": "f1a16a99cfd8bd1510722cb3746256fb9391bf474a02d0c5fe28ee1071bc5ae6",
+  "node_count": 174,
   "curated_count": 36,
   "region_counts": {
     "north-america": 40,
     "south-america": 8,
-    "europe": 49,
+    "europe": 50,
     "africa": 5,
     "middle-east": 16,
     "asia": 50,
     "oceania": 2,
-    "unknown": 2
+    "unknown": 3
   },
   "missing_curated_ids": [
     "OM_110"
@@ -645,6 +645,16 @@
       "region": "europe"
     },
     {
+      "id": "EU_HR_10",
+      "ip": "45.196.232.54",
+      "location": "Croatia, Zagreb",
+      "provider": "Osnet Telecom",
+      "short_location": "HR Zag",
+      "short_provider": "Osnet",
+      "country_code": "HR",
+      "region": "unknown"
+    },
+    {
       "id": "EU_IE_10",
       "ip": "188.211.233.230",
       "location": "Ireland, Dublin",
@@ -761,6 +771,16 @@
       "provider": "Leaseweb",
       "short_location": "NL Ams",
       "short_provider": "LeaseW",
+      "country_code": "NL",
+      "region": "europe"
+    },
+    {
+      "id": "EU_NL_80",
+      "ip": "89.248.167.57",
+      "location": "Netherlands, Amsterdam",
+      "provider": "IPVolume",
+      "short_location": "NL Ams",
+      "short_provider": "IPVol",
       "country_code": "NL",
       "region": "europe"
     },
