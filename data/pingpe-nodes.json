@@ -6,21 +6,23 @@
     "target": "191.223.216.145",
     "method": "public-task-result"
   },
-  "observed_at": "2026-11-15T20:30:42.322Z",
-  "catalog_hash": "f1a16a99cfd8bd1510722cb3746256fb9391bf474a02d0c5fe28ee1071bc5ae6",
-  "node_count": 174,
-  "curated_count": 36,
+  "observed_at": "2026-11-29T20:31:06.748Z",
+  "catalog_hash": "5cec9ba47715d897fa307e74bce87508f5ca4dffbacdb6970f6600299f01ad1e",
+  "node_count": 171,
+  "curated_count": 34,
   "region_counts": {
     "north-america": 40,
     "south-america": 8,
     "europe": 50,
     "africa": 5,
-    "middle-east": 16,
+    "middle-east": 14,
     "asia": 50,
     "oceania": 2,
-    "unknown": 3
+    "unknown": 2
   },
   "missing_curated_ids": [
+    "TR_110",
+    "IL_110",
     "OM_110"
   ],
   "nodes": [
@@ -645,16 +647,6 @@
       "region": "europe"
     },
     {
-      "id": "EU_HR_10",
-      "ip": "45.196.232.54",
-      "location": "Croatia, Zagreb",
-      "provider": "Osnet Telecom",
-      "short_location": "HR Zag",
-      "short_provider": "Osnet",
-      "country_code": "HR",
-      "region": "unknown"
-    },
-    {
       "id": "EU_IE_10",
       "ip": "188.211.233.230",
       "location": "Ireland, Dublin",
@@ -1015,16 +1007,6 @@
       "region": "asia"
     },
     {
-      "id": "IL_110",
-      "ip": "147.78.2.180",
-      "location": "Israel, Tel Aviv",
-      "provider": "Oneprovider",
-      "short_location": "IL TA",
-      "short_provider": "OnePr",
-      "country_code": "IL",
-      "region": "middle-east"
-    },
-    {
       "id": "IL_120",
       "ip": "107.150.179.76",
       "location": "Israel, Tel Aviv",
@@ -1271,16 +1253,6 @@
       "provider": "Netdirekt",
       "short_location": "TR Izm",
       "short_provider": "Netdir",
-      "country_code": "TR",
-      "region": "middle-east"
-    },
-    {
-      "id": "TR_110",
-      "ip": "185.123.101.33",
-      "location": "Turkey, Istanbul",
-      "provider": "Oneprovider",
-      "short_location": "TR Ist",
-      "short_provider": "OnePr",
       "country_code": "TR",
       "region": "middle-east"
     },
@@ -2053,30 +2025,6 @@
       "region": "africa",
       "label": "PingPE-KE-Nairobi-NetActuate",
       "reason": "East Africa anchor"
-    },
-    {
-      "id": "TR_110",
-      "ip": "185.123.101.33",
-      "location": "Turkey, Istanbul",
-      "provider": "Oneprovider",
-      "short_location": "TR Ist",
-      "short_provider": "OnePr",
-      "country_code": "TR",
-      "region": "middle-east",
-      "label": "PingPE-TR-Istanbul-Oneprovider",
-      "reason": "Europe-to-Middle-East gateway anchor"
-    },
-    {
-      "id": "IL_110",
-      "ip": "147.78.2.180",
-      "location": "Israel, Tel Aviv",
-      "provider": "Oneprovider",
-      "short_location": "IL TA",
-      "short_provider": "OnePr",
-      "country_code": "IL",
-      "region": "middle-east",
-      "label": "PingPE-IL-TelAviv-Oneprovider",
-      "reason": "Eastern Mediterranean anchor"
     },
     {
       "id": "UAE_3",
