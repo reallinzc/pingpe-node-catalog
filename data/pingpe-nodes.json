@@ -6,9 +6,9 @@
     "target": "191.223.216.145",
     "method": "public-task-result"
   },
-  "observed_at": "2026-11-29T20:31:06.748Z",
-  "catalog_hash": "5cec9ba47715d897fa307e74bce87508f5ca4dffbacdb6970f6600299f01ad1e",
-  "node_count": 171,
+  "observed_at": "2026-12-06T20:30:24.015Z",
+  "catalog_hash": "198977e5061a951826f042b40143a9d5cce5d6dbd146217f0c0f22889b3343fa",
+  "node_count": 172,
   "curated_count": 34,
   "region_counts": {
     "north-america": 40,
@@ -18,7 +18,7 @@
     "middle-east": 14,
     "asia": 50,
     "oceania": 2,
-    "unknown": 2
+    "unknown": 3
   },
   "missing_curated_ids": [
     "TR_110",
@@ -645,6 +645,16 @@
       "short_provider": "Fusion",
       "country_code": "GR",
       "region": "europe"
+    },
+    {
+      "id": "EU_HR_10",
+      "ip": "45.196.232.54",
+      "location": "Croatia, Zagreb",
+      "provider": "Osnet Telecom",
+      "short_location": "HR Zag",
+      "short_provider": "Osnet",
+      "country_code": "HR",
+      "region": "unknown"
     },
     {
       "id": "EU_IE_10",
