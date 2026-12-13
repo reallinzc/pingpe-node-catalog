@@ -6,12 +6,12 @@
     "target": "191.223.216.145",
     "method": "public-task-result"
   },
-  "observed_at": "2026-12-06T20:30:24.015Z",
-  "catalog_hash": "198977e5061a951826f042b40143a9d5cce5d6dbd146217f0c0f22889b3343fa",
-  "node_count": 172,
+  "observed_at": "2026-12-13T20:30:17.614Z",
+  "catalog_hash": "13fccad6d870ba91ef3f94f8c5abf4db0d9c1904ea759d3df65f6b8971951e86",
+  "node_count": 171,
   "curated_count": 34,
   "region_counts": {
-    "north-america": 40,
+    "north-america": 39,
     "south-america": 8,
     "europe": 50,
     "africa": 5,
@@ -1453,16 +1453,6 @@
       "provider": "Cogent",
       "short_location": "US LA",
       "short_provider": "Cogent",
-      "country_code": "US",
-      "region": "north-america"
-    },
-    {
-      "id": "US_CA_5",
-      "ip": "174.137.48.255",
-      "location": "USA, CA, Fremont",
-      "provider": "IT7 FMT2",
-      "short_location": "US Fmt",
-      "short_provider": "IT7",
       "country_code": "US",
       "region": "north-america"
     },
