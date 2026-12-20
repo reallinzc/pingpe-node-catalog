@@ -6,17 +6,17 @@
     "target": "191.223.216.145",
     "method": "public-task-result"
   },
-  "observed_at": "2026-12-13T20:30:17.614Z",
-  "catalog_hash": "13fccad6d870ba91ef3f94f8c5abf4db0d9c1904ea759d3df65f6b8971951e86",
-  "node_count": 171,
+  "observed_at": "2026-12-20T20:30:07.789Z",
+  "catalog_hash": "cc2d0a1669fdc0a521b63923350f9b8d785639f65eb6d0507d9bc86d96520bc0",
+  "node_count": 169,
   "curated_count": 34,
   "region_counts": {
     "north-america": 39,
     "south-america": 8,
-    "europe": 50,
+    "europe": 49,
     "africa": 5,
     "middle-east": 14,
-    "asia": 50,
+    "asia": 49,
     "oceania": 2,
     "unknown": 3
   },
@@ -173,16 +173,6 @@
       "provider": "Carnival",
       "short_location": "BD Dhk",
       "short_provider": "Crnval",
-      "country_code": "BD",
-      "region": "asia"
-    },
-    {
-      "id": "BD_290",
-      "ip": "202.37.52.72",
-      "location": "Bangladesh, Cumilla",
-      "provider": "CCTV Online",
-      "short_location": "BD Cum",
-      "short_provider": "CCTVOn",
       "country_code": "BD",
       "region": "asia"
     },
@@ -583,16 +573,6 @@
       "provider": "ZetNet",
       "short_location": "ES Mad",
       "short_provider": "ZetNet",
-      "country_code": "ES",
-      "region": "europe"
-    },
-    {
-      "id": "EU_ES_210",
-      "ip": "194.26.100.175",
-      "location": "Spain, Barcelona",
-      "provider": "Cubepath",
-      "short_location": "ES Bcn",
-      "short_provider": "Cubpth",
       "country_code": "ES",
       "region": "europe"
     },
@@ -1257,16 +1237,6 @@
       "region": "asia"
     },
     {
-      "id": "TR_105",
-      "ip": "78.40.228.49",
-      "location": "Turkey, Izmir",
-      "provider": "Netdirekt",
-      "short_location": "TR Izm",
-      "short_provider": "Netdir",
-      "country_code": "TR",
-      "region": "middle-east"
-    },
-    {
       "id": "TR_111",
       "ip": "213.142.132.134",
       "location": "Turkey, Istanbul",
@@ -1293,6 +1263,16 @@
       "provider": "Netlen",
       "short_location": "TR Ist",
       "short_provider": "Netlen",
+      "country_code": "TR",
+      "region": "middle-east"
+    },
+    {
+      "id": "TR_122",
+      "ip": "91.151.94.17",
+      "location": "Turkey, Bursa",
+      "provider": "Datafex",
+      "short_location": "TR Bur",
+      "short_provider": "Datafx",
       "country_code": "TR",
       "region": "middle-east"
     },
