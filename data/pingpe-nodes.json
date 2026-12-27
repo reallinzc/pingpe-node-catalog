@@ -6,14 +6,14 @@
     "target": "191.223.216.145",
     "method": "public-task-result"
   },
-  "observed_at": "2026-12-20T20:30:07.789Z",
-  "catalog_hash": "cc2d0a1669fdc0a521b63923350f9b8d785639f65eb6d0507d9bc86d96520bc0",
-  "node_count": 169,
+  "observed_at": "2026-12-27T20:30:54.563Z",
+  "catalog_hash": "57c7e986f48f2cbbf1d7e97ac7a7c8bd5a784ed420f8cfac497153a599b64cb1",
+  "node_count": 170,
   "curated_count": 34,
   "region_counts": {
     "north-america": 39,
     "south-america": 8,
-    "europe": 49,
+    "europe": 50,
     "africa": 5,
     "middle-east": 14,
     "asia": 49,
@@ -107,16 +107,6 @@
       "region": "asia"
     },
     {
-      "id": "BD_160",
-      "ip": "114.130.57.222",
-      "location": "Bangladesh, Dhaka",
-      "provider": "Mango",
-      "short_location": "BD Dhk",
-      "short_provider": "Mango",
-      "country_code": "BD",
-      "region": "asia"
-    },
-    {
       "id": "BD_180",
       "ip": "103.81.104.242",
       "location": "Bangladesh, Dhaka",
@@ -173,6 +163,16 @@
       "provider": "Carnival",
       "short_location": "BD Dhk",
       "short_provider": "Crnval",
+      "country_code": "BD",
+      "region": "asia"
+    },
+    {
+      "id": "BD_290",
+      "ip": "202.37.52.72",
+      "location": "Bangladesh, Cumilla",
+      "provider": "CCTV Online",
+      "short_location": "BD Cum",
+      "short_provider": "CCTVOn",
       "country_code": "BD",
       "region": "asia"
     },
@@ -573,6 +573,16 @@
       "provider": "ZetNet",
       "short_location": "ES Mad",
       "short_provider": "ZetNet",
+      "country_code": "ES",
+      "region": "europe"
+    },
+    {
+      "id": "EU_ES_210",
+      "ip": "194.26.100.175",
+      "location": "Spain, Barcelona",
+      "provider": "Cubepath",
+      "short_location": "ES Bcn",
+      "short_provider": "Cubpth",
       "country_code": "ES",
       "region": "europe"
     },
